@@ -4,11 +4,11 @@ ReviewApp is a web app aimed to remove unwelcome biases from the Hackership appl
 
 Here's a quick overview of the app's main functionality.
 
+##Navigation
+* **Main** 
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/main-app.png)
 _Main page._
-
-##Navigation
-* **Main** gives the user all the applications in the various stages. Which stages (incoming, in review.. etc) are visible depends on the role of the user. 
+Gives the user all the applications in the various stages. Which stages (incoming, in review.. etc) are visible depends on the role of the user. 
 * **Focus mode** gives the user a selection of applications that require immediate action. The selection depends on the role of the user (admin, reviewer, coach, etc.).
 * **Search** allows the user to search for applications based on the applicants name. This feature was added to be able to find specific applications, even though they appear completely anonymized. 
 * **Emails** When an applicant sends an email to the specific address generated for them, they will show up here first. Only after they are anonymized by an admin will they show up in the application.
