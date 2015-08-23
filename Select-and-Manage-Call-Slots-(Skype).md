@@ -2,6 +2,7 @@ At the end of the review process there is a Skype call with the applicant. At th
 
 To facilitate this process we build an app that allows reviewers to give their availability:
 They can indicate they will always be available for a specific day/time:
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/call-slots.png)
 
 They can indicate they will be available once at a specific date.
 They can delete a slot.
