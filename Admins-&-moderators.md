@@ -9,4 +9,5 @@ From the settings panel on the right, admins and moderators can navigate to this
 Allow the admin and moderator to reject an application, set an application to inactive (for instance after an applicant indicates they dropped out), or email the applicant outside of the normal email stage of the process.
 
 ##C. Move Application
+![move app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/move-stage.png)
 Applications usually move along with the process, but occasionally you want to be able to skip a few stages or go back. This menu makes that possible!
