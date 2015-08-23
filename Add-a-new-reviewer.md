@@ -1,1 +1,0 @@
-Admins can add new reviewers and assign them roles. The new reviewer will receive an email with username and option to set a password.
