@@ -11,17 +11,17 @@ This is the first page after login:
 
 The main page gives the user all the applications in the various stages. Which stages (incoming, in review.. etc) are visible depends on the role of the user. 
 
-Stages:
+**Stages:**
  1. Incoming: admins anonymize all content.
  2. In review: assigned reviewers add questions to the applicant.
  3. Ready for email: moderators review questions and hit the 'email applicant' button.
  4. Reply received: admin anonymizes email content.
  5. Review reply: assigned reviewers review the emailed replies and give feedback. If needed they can add follow-up questions that should be asked during Skype interview. 
  6. Moderator or admin ends stage 5. by sending skype invitation to the applicant (or rejecting the application).
-7. Skype scheduled: these applications are no longer anonymous. Applicants await skype call.
-8. Skyped: skype reviewers relay observation. Assigned reviewers make final decision.
-9. 9-12. stages related to outcome process + payment
-10. 13. this is where inactive applications live.
+ 7. Skype scheduled: these applications are no longer anonymous. Applicants await skype call.
+ 8. Skyped: skype reviewers relay observation. Assigned reviewers make final decision.
+ 9 - 12. Stages related to outcome process + payment
+ 13. this is where inactive applications live.
 
 ###Focus Mode
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/focus-mode.png)
