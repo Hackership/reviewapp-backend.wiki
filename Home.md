@@ -20,8 +20,8 @@ Stages:
 6. Moderator or admin ends stage 5. by sending skype invitation to the applicant (or rejecting the application).
 7. Skype scheduled: these applications are no longer anonymous. Applicants await skype call.
 8. Skyped: skype reviewers relay observation. Assigned reviewers make final decision.
-9-12: stages related to outcome process + payment
-13: this is where inactive applications live.
+9. 9-12. stages related to outcome process + payment
+10. 13. this is where inactive applications live.
 
 ###Focus Mode
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/focus-mode.png)
