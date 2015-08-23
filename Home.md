@@ -17,7 +17,7 @@ The main page gives the user all the applications in the various stages. Which s
  3. _**Ready for email:**_ moderators review questions and hit the 'email applicant' button.
  4. _**Reply received:**_ admin anonymizes email content.
  5. _**Review reply:**_ assigned reviewers review the emailed replies and give feedback. If needed they can add follow-up questions that should be asked during Skype interview. 
- 6. Moderator or admin ends stage 5. by sending skype invitation to the applicant (or rejecting the application).
+ 6. _**Skype Invite Sent:**_ Moderator or admin ends stage 5. by sending skype invitation to the applicant (or rejecting the application).
  7. _**Skype scheduled: **_these applications are no longer anonymous. Applicants await skype call.
  8. _**Skyped:**_ skype reviewers relay observation. Assigned reviewers make final decision.
 The remainder are stages related to payment and grants, as well as inactive applications.
