@@ -5,7 +5,7 @@ ReviewApp is a web app aimed to remove unwelcome biases from the Hackership appl
 Here's a quick overview of the app's main functionality.
 
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/main-app.png)
-***Main Page***
+_Main page._
 
 ##Navigation
 * **Main** gives the user all the applications in the various stages. Which stages (incoming, in review.. etc) are visible depends on the role of the user. 
