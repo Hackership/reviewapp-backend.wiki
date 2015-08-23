@@ -1,4 +1,4 @@
-Welcome to the ReviewApp (yes, terrible naming, we know!) wiki!
+Welcome to the ReviewApp (yes, terrible naming, we know..) wiki!
 
 ReviewApp is a web app aimed to remove unwelcome biases from the Hackership application review process - written in **React.js and Flask**. It allows an admin to anonymize student applications, after which reviewers can read, make comments, send e-mails and change the status of the application. It also helps reviewers make skype appointments with applicants (during the non-anonymous phase of the review process).
 
@@ -20,6 +20,7 @@ The main page gives the user all the applications in the various stages. Which s
  6. _**Skype Invite Sent:**_ Moderator or admin ends stage 5. by sending skype invitation to the applicant (or rejecting the application).
  7. _**Skype Scheduled: **_these applications are no longer anonymous. Applicants await skype call.
  8. _**Skyped:**_ skype reviewers relay observation. Assigned reviewers make final decision.
+
 The remainder are stages related to payment and grants, as well as inactive applications.
 
 ###Focus Mode
