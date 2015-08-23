@@ -32,13 +32,18 @@ In this section we'll take a closer look at the application itself.
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/application.png)
 ### Header
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/header.png)
-Contains a user name (not a real name), a avatar to make the application more recognizable, and a status.In addition, number of comments, questions and emails is shown below the username. If the application is in review the status will show a deadline.
+The header contains a user name (not a real name), a avatar to make the application more recognizable, and a status. In addition, number of comments, questions and emails is shown below the username. If the application is in review the status will show a deadline.
 
 ###Instruction
-
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/instruction.png)
 Tells the user what to do with the application for the specific stage it is in.
-* **Body**
 
+###General Info
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/general-info.png)
+Tells the user which cohort the application belongs to and which reviewers have been assigned to it. In the skype stage of the application phase this also includes a skypename and the applicant's real name.
+
+###Body
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/body.png)
 These are all the answers to the questions we received from the applicants. In the incoming stage (admin only) these will be editable to make it  possible for the admin to take out sensitive information. Once the admin is done, this content will be stored separately as anonymous content.
 * **Comments**
 
