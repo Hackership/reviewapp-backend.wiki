@@ -4,7 +4,7 @@ ReviewApp is a web app aimed to remove unwelcome biases from the Hackership appl
 
 Here's a quick overview of the app's main functionality.
 
-##Navigation
+## A. Navigation
 ###Main Page
 This is the first page after login:
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/main-app.png)
@@ -14,18 +14,27 @@ The main page gives the user all the applications in the various stages. Which s
 ###Focus Mode
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/focus-mode.png)
 In focus mode the user views only those applications that require immediate action. Only the current application is in view. The selection depends on the role of the user (admin, reviewer, coach, etc.).
-* **Search** allows the user to search for applications based on the applicants name. This feature was added to be able to find specific applications, even though they appear completely anonymized. 
-* **Emails** When an applicant sends an email to the specific address generated for them, they will show up here first. Only after they are anonymized by an admin will they show up in the application.
 
-### Filter
-User can filter the applications based on the batch (cohort) they belong too:
+###Search 
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/search.png)
+Allows the user to search for applications based on the applicants name. This feature was added to be able to find specific applications, even though they appear completely anonymized. 
+
+###Emails 
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/emails.png)
+When an applicant sends an email to the specific address generated for them, they will show up here first. Only after they are anonymized by an admin will they show up in the application, to be viewed by the reviewer.
+
+## B. Filter
+Users can filter the applications based on the batch (cohort) they belong too:
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/batch-filter.png)
 
-#3. The application
-* **Header** 
+## C. The Application
+In this section we'll take a closer look at the application itself.
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/application.png)
+### Header
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/header.png)
+Contains a user name (not a real name), a avatar to make the application more recognizable, and a status.In addition, number of comments, questions and emails is shown below the username. If the application is in review the status will show a deadline.
 
-Contains a user name (not a real name), a avatar to make the application more recognizable, and a status. If the application is in review the status will show a deadline.
-* **Instruction**
+###Instruction
 
 Tells the user what to do with the application for the specific stage it is in.
 * **Body**
