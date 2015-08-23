@@ -70,4 +70,4 @@ All reviewers are invited to leave questions for each application. These questio
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/settings.png)
 In the right corner you find the user icon and a dropdown button, those are your settings. From here you can log out, see when the app was last (automatically) reloaded, get help, or report a bug. 
 
-Admins, moderators have number of [additional capabilities](https://github.com/Hackership/reviewapp-backend/wiki/Admins-&-moderators). 
+Admins, moderators have number of [additional capabilities](https://github.com/Hackership/reviewapp-backend/wiki/Admins-&-moderators). Those who have Skype privileges (i.e. users who will Skype with the applicants) will also see a 'Manage Call Slots' option, further explained [here](https://github.com/Hackership/reviewapp-backend/wiki/Select-and-Manage-Call-Slots-%28Skype%29).
