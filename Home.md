@@ -51,7 +51,7 @@ These are all the answers to the questions we received from the applicants. In t
 All users can comment on the application.
 
 ###Question
-![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/comments.png)
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/question.png)
 All reviewers are invited to leave questions for each application. These questions will be emailed to the applicant, after the first stage. It is the moderators job to make sure the questions are of sufficient quality before sending them out.
 
 ##D Settings
