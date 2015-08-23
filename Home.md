@@ -44,13 +44,16 @@ Tells the user which cohort the application belongs to and which reviewers have 
 
 ###Body
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/body.png)
-These are all the answers to the questions we received from the applicants. In the incoming stage (admin only) these will be editable to make it  possible for the admin to take out sensitive information. Once the admin is done, this content will be stored separately as anonymous content.
-* **Comments**
+These are all the answers to the questions we received from the applicants. In the incoming stage (admin only) the body is editable to make it possible for the admin to take out sensitive information. Once the admin is done, the resulting body content will be stored separately as anonymous content.
 
+###Comments
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/comments.png)
 All users can comment on the application.
-* **Questions**
 
+###Question
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/comments.png)
 All reviewers are invited to leave questions for each application. These questions will be emailed to the applicant, after the first stage. It is the moderators job to make sure the questions are of sufficient quality before sending them out.
 
-#4. Settings
+##D Settings
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/settings.png)
 In the right corner you find the user icon and a dropdown button, those are your settings. From here you can log out, see when the app was last (automatically) reloaded, get help, or report a bug. Admins and moderators have the added ability to manage call slots and add new reviewers (or other users).
