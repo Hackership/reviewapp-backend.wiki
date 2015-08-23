@@ -47,7 +47,7 @@ Tells the user which cohort the application belongs to and which reviewers have 
 These are all the answers to the questions we received from the applicants. In the incoming stage (admin only) the body is editable to make it possible for the admin to take out sensitive information. Once the admin is done, the resulting body content will be stored separately as anonymous content.
 
 ###Comments
-![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/comments.png)
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/comments-questions.png)
 All users can comment on the application.
 
 ###Question
