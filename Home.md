@@ -6,19 +6,20 @@ Here's a quick overview of the app's main functionality.
 
 ##Navigation
 ###Main Page
- 
+This is the first page after login:
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/main-app.png)
 
 The main page gives the user all the applications in the various stages. Which stages (incoming, in review.. etc) are visible depends on the role of the user. 
-* **Focus mode** 
 
+###Focus Mode
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/focus-mode.png)
 In focus mode the user views only those applications that require immediate action. Only the current application is in view. The selection depends on the role of the user (admin, reviewer, coach, etc.).
 * **Search** allows the user to search for applications based on the applicants name. This feature was added to be able to find specific applications, even though they appear completely anonymized. 
 * **Emails** When an applicant sends an email to the specific address generated for them, they will show up here first. Only after they are anonymized by an admin will they show up in the application.
 
-#2. Filter
-Filter applications based on the batch (cohort) they belong too.
+### Filter
+User can filter the applications based on the batch (cohort) they belong too:
+![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/batch-filter.png)
 
 #3. The application
 * **Header** 
