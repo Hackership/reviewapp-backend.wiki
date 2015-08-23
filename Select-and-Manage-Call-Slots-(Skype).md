@@ -9,4 +9,4 @@ In addition to giving one specific date/time, users can indicate they will be av
 They can delete a slot by clicking on it:
 ![main app](https://github.com/Hackership/reviewapp-backend/blob/master/screenshots/remove-slots.png)
 
-The applicant will receive an email with a link to the call slot page, where they can select an available slot. Once all is confirmed the slot will be added to all Google Calendars, automatically.
+The applicant will receive an email with a link to the call slot page, where they can select an available slot. Once all is confirmed the slot will be added to all Google Calendars, automatically. The users sets their timezone when they start the app.
