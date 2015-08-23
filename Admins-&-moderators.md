@@ -1,0 +1,1 @@
+Here is an overview of the special capabilities for admins and moderators. Note that only admins are allowed the see the initial non-anonymous version of the application.
